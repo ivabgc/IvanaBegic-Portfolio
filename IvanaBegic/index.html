@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ivana Begić – Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+
+    <!-- Fontovi -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body class="dark">
+
+   
+    <div class="theme-switch">
+        <span>🌞</span>
+        <label class="switch">
+            <input type="checkbox" id="mode-toggle">
+            <span class="slider"></span>
+        </label>
+        <span>🌙</span>
+    </div>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo">IVANA BEGIĆ</div>
+
+            <nav class="nav-links">
+                <a href="#about">O meni</a>
+                <a href="#skills">Vještine</a>
+                <a href="#projects">Projekti</a>
+                <a href="#contact">Kontakt</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SEKCIJA-->
+    <section class="hero fade">
+        <img src="imagesprofile.jpg" class="hero-photo" alt="Ivana Begić">
+
+        <h1 class="hero-title">Ivana Begić</h1>
+        <p class="hero-subtitle">
+            Junior Web Developer · PHP · MySQL · JavaScript · HTML · CSS · REACT
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#projects" class="btn-main">Projekti</a>
+            <a href="#contact" class="btn-line">Kontakt</a>
+        </div>
+    </section>
+
+    <!-- O MENI -->
+    <section id="about" class="section fade">
+        <h2 class="section-title">O meni</h2>
+        <p class="section-text">
+            Ja sam Ivana — komunikativna, motivirana i vedra osoba koja voli minimalizam, 
+            backend logiku i stvaranje modernih web rješenja. Fokus mi je na PHP-u, MySQL-u 
+            i JavaScriptu te izgradnji REST API aplikacija. Ali strast teži u frontend dijelu.
+        </p>
+    </section>
+
+    <!-- VJESTINE -->
+    <section id="skills" class="section fade">
+        <h2 class="section-title">Vještine</h2>
+
+        <div class="skills-grid">
+            <div class="skill-card">PHP • OOP • API</div>
+            <div class="skill-card">MySQL • Relacije • JOIN</div>
+            <div class="skill-card">JavaScript • DOM</div>
+            <div class="skill-card">HTML • CSS</div>
+            <div class="skill-card">Git • GitHub • Postman</div>
+            <div class="skill-card">Organizacija • Komunikacija</div>
+        </div>
+    </section>
+
+    <!-- PROJEKTI -->
+    <section id="projects" class="section fade">
+        <h2 class="section-title">Projekti</h2>
+
+        <div class="project-card">
+            <h3>TEKICA – CRUD Web App</h3>
+            <p>REST API u PHP-u, MySQL relacije, CRUD funkcionalnosti, frontend tablični prikaz.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span><span>JS</span><span>API</span></div>
+        </div>
+
+        <div class="project-card">
+            <h3>JS Mini Apps</h3>
+            <p>Pig igra, Guess the Number, kalkulator, DOM manipulacija i interaktivnost.</p>
+            <div class="tags"><span>JavaScript</span><span>DOM</span><span>UX</span><span>HTML</span><span>CSS</span></div>
+        </div>
+    </section>
+
+    <!-- KONTAKT -->
+    <section id="contact" class="section fade">
+        <h2 class="section-title">Kontakt</h2>
+        <div class="contact-box">
+            <p><strong>Telefon:</strong>063/711-234</p>
+            <p><strong>Email:</strong> ivak.bgc@gmail.com</p>
+            <p><strong>Lokacija:</strong> Posušje, BiH</p>
+        </div>
+        <a href="mailto:ivak.bgc@gmail.com" class="btn-main center">Pošalji email</a>
+    </section>
+
+    <footer>
+        © <span id="year"></span> Ivana Begić
+    </footer>
+
+</body>
+</html>
